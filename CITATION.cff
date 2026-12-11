@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Hub, please cite it as below."
+type: software
+title: Hub
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED Hub - a calm, focused community hub for FED builders and creators, with Slack/Discord-style channels and a FED-OS forum front end."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Hub"
+url: "https://museaibot.github.io/Hub/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
